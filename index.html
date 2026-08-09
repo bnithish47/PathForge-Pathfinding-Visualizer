@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijkstra's Algorithm Visualization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Dijkstra's Algorithm Visualization</h1>
+    <div id="controls">
+        <label for="startNode">Start Node:</label>
+        <input type="text" id="startNode" placeholder="Enter Start Node (e.g., A)">
+        <label for="targetNode">Target Node:</label>
+        <input type="text" id="targetNode" placeholder="Enter Target Node (e.g., H)">
+        <button onclick="runDijkstra()">Find Shortest Path</button>
+    </div>
+    <canvas id="graphCanvas" width="600" height="400"></canvas>
+    <h2>Priority Queue</h2>
+    <div id="priorityQueue"></div>
+    <h2>Algorithm Iterations</h2>
+    <table id="iterationsTable" border="1">
+        <thead>
+            <tr>
+                <th>Iteration</th>
+                <th>Current Node</th>
+                <th>Neighbor</th>
+                <th>New Distance</th>
+                <th>Queue State</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <h2>Shortest Path</h2>
+    <div id="shortestPath"></div>
+    <script src="script.js"></script>
+</body>
+</html>
